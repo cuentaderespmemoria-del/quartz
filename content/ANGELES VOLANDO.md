@@ -1,5 +1,14 @@
 ```chords
+Tono: [D]
 
-Intro Mando: //G# A G# E B // //B
+Intro Mando:
+//F# G  F# D  A  //
+//A  G  A  E  C# //
+//G  A  G  D  B  //
+F# - C  D  E  F# G  
+
+F# D  A  G  E  
+
+
 
 ```
