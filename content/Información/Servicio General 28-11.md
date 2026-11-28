@@ -1,5 +1,5 @@
 
-# SER. GENERAL 21-11
+# SER. GENERAL 28-11
 
 **Himnos:
 [[272 DE LA TIERRA DE EGIPTO]] Do/La 

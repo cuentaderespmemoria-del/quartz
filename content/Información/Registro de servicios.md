@@ -1,23 +1,48 @@
 
-
-# SER. GENERAL 14-10 r
+# SER. ESTUDIO 24-11
 
 **Himnos:
-304 EN LA TIERRA SOY UN PEREGRINO
-326 VARIOS AÑOS HE LUCHADO
-204 QUE MI VIDA ENTERA ESTÉ empieza te juntos
-148 SI EN ESTA NOCHE
-252 EN UN MONTE LEJANO la dejamos por re
+
+**
+
+**Alabanzas:
+
+**
+
+
+# SER. GENERAL 21-11 rev
+# SER. ESTUDIO 17-11
+
+**Himnos:
+301 UN DÍA CRISTO VOLVERÁ
+170 EL SEÑOR RESUCITÓ
+**
+
+**Alabanzas:
+SALMO 121
+MI CORAZÓN
+**
+
+# SER. GENERAL 14-11
+
+**Himnos:
+252 EN UN MONTE LEJANO
+204 QUE MI VIDA ENTERA ESTÉ
 **
 
 **Alabanzas:
 CUANDO ESTOY EN LUCHAS Y EN PRUEBAS
+EL AMOR DE CRISTO
+Algo está cayendo aquí
+ENCOMIENDA A JEHOVÁ y ASÍ COMO EL SIERVO
 CRISTO REINARÁ
-YO HE CREÍDO
-ABRE HOY TU CORAZÓN
 **
 
-# SER. ESTUDIO
+**Coros:
+MD Mi Menor 14-11
+**
+
+# SER. ESTUDIO 10-11
 
 **Himnos:
 300 UN SALVADOR HALLÉ
@@ -29,7 +54,7 @@ NO SÉ POR QUÉ
 **
 
 
-# SER. GENERAL 07-10
+# SER. GENERAL 07-11
 
 **Himnos:
 186 HAS HALLADO EN CRISTO
@@ -49,7 +74,7 @@ SI NO CUESTA NADA**
 **Extra:
 MORA EN MI VIDA **
 
-# SER. ESTUDIO
+# SER. ESTUDIO 04-11
 
 **Himnos:
 301 UN DÍA CRISTO VOLVERÁ
@@ -62,7 +87,7 @@ OH QUE HERMOSO ES PENSAR
 **
 
 
-# SER. GENERAL 31-09
+# SER. GENERAL 31-10
 
 **Himnos: 
 21 MIRAD AL SALVADOR mi
@@ -90,7 +115,7 @@ YO HE CREÍDO Estribillo por rem si la tocamos por lam
 **
 
 
-# SER. GENERAL 24-09
+# SER. GENERAL 24-10
 
 **Himnos:
 237 EN TINIEBLAS DE MALDAD
@@ -115,7 +140,7 @@ Coros sol
 Yo he creído (nos equivocamos de nota pero se recuperó)
 No sé porque **
 
-# SER. GENERAL 17-09
+# SER. GENERAL 17-10
 
 **HIMNOS: 
 93 A JESUCRISTO VEN SIN TARDAR
@@ -140,7 +165,7 @@ POR AMOR
 **EXTRA:
 HOY DÍA VI**
 
-# SER. GENERAL 07-09
+# SER. GENERAL 07-10
 
 **HIMNOS:
 123 LA DÉBIL CUERDA MI
@@ -158,7 +183,7 @@ SI VALE LA PENA SOL**
 ESTÁ LLOVIENDO BENDICIÓN*
 HAY UN LIRIO***
 
-# SER. GENERAL 03-09
+# SER. GENERAL 03-10
 
 **Himnos (4):**
 

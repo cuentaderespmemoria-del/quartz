@@ -1,6 +1,6 @@
 ---
 Categoria: Alab. 4 Tiempos Rapido
-Tono:🔹
+Tono: Mi Menor🔹
 ---
 
 TONO: 
