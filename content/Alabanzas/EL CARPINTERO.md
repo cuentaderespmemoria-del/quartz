@@ -2,7 +2,7 @@
 Categoria: Alab. Tiempos Diferentes
 Tono: Mi Mayor🔹
 ---
-TONO: MI MAYOR	
+TONO: MI MAYOR [🎧](https://youtu.be/oQS-rH_YjT0?si=ZAC38WgOtBKWb0wA)
 
 **CARGANDO VA EL CARPINTERO
 EN MEDIO DE LA MULTITUD

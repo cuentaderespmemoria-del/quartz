@@ -3,7 +3,7 @@ Categoria: Congregacional
 Tono: La Mayor
 Estado: 🔵
 ---
-TONO: LA / 2 TIEMPOS
+TONO: LA / 2 TIEMPOS [[335 EN LA VERGONZOSA CRUZ 🎼|🎼]]
 
 **-1-
 EN LA VERGONZOSA CRUZ,

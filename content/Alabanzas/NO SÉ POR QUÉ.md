@@ -1,8 +1,8 @@
 ---
 Categoria: Alab. 4 Tiempos Lento
-Tono: Re Menor
+Tono: La Menor
 ---
-TONO: RE MENOR
+TONO: LA MENOR
 
 **-1-
 NO SE POR QUE, SEÑOR TU ME TOCASTE

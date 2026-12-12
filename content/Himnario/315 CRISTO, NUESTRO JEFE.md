@@ -1,6 +1,6 @@
 ---
 Categoria: Predicación a la calle
-Tono: La Mayor
+Tono: Sol Mayor
 Estado: 🔵
 ---
 TONO: LA / 2 TIEMPOS

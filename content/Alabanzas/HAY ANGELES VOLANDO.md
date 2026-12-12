@@ -1,9 +1,9 @@
 ---
 Categoria: Alab. 2 Tiempos Normal
-Tono: Re Mayor
+Tono: Mi Mayor
 ---
 
-TONO: RE MAYOR
+TONO: MI MAYOR
 
 **-1-
 SI SIENTES UN MURMULLO MUY CERCA DE TI

@@ -1,8 +1,8 @@
 ---
 Categoria: Alab. 2 Tiempos Normal
-Tono: Re Menor
+Tono: La Menor
 ---
-TONO: RE MENOR
+TONO: LA MENOR
 
 **-1-
 MUCHOS DECIMOS AL MUNDO; 
