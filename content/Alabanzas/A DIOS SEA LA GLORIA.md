@@ -1,6 +1,7 @@
 ---
 Categoria: Alab. 4 Tiempos Rapido
 Tono: Sol Mayor
+Tags: [Gratitud, Amor-De-Dios, Alabanza, Cruz, Solemne, Accion-De-Gracias]
 ---
 TONO: SOL MAYOR
 

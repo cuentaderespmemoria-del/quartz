@@ -1,9 +1,9 @@
 ---
 Categoria: Alab. 4 Tiempos Rapido
-Tono: Mi Menor🔹
+Tono: Si Menor🔹
 ---
 
-TONO: 
+TONO: SI MENOR [[CUARTO VARÓN 🎼|🎼]]
 
 **-1-
 SÉ QUE SALDRÉ ADELANTE EN EL NOMBRE DE JESÚS

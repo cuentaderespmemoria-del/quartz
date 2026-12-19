@@ -2,7 +2,7 @@
 Categoria: Alab. 2 Tiempos Normal
 Tono: La Menor
 ---
-TONO: LA MENOR
+TONO: LA MENOR → MAYOR
 
 **-1-
 SEÑOR MANIFIESTA TU PODER

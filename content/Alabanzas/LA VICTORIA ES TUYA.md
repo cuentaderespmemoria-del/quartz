@@ -2,7 +2,7 @@
 Categoria: Alab. 4 Tiempos Lento
 Tono: Do Mayor
 ---
-TONO: DO MAYOR
+TONO: DO MAYOR [[LA VICTORIA ES TUYA 🎼|🎼]]
 
 **-1-
 LEVANTA TU MIRADA AHORA

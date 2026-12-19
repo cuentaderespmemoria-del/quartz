@@ -1,0 +1,29 @@
+# SER. GENERAL
+
+**Himnos:
+[[228 CRISTO ME AYUDA]]1 sol
+[[155 CUANDO COMBATIDO]] re
+[[273 DÍA DE VICTORIA]]
+**
+
+**Alabanzas:
+[[DAME SABIDURÍA]] lam M
+[[MIRA MI VIDA]] lam
+[[HE AQUÍ YO VENGO PRONTO]] sol
+[[LA VICTORIA ES TUYA]]
+**
+
+**Revisar:
+[[CUARTO VARÓN]]
+[[407 SEMBRADORES, ADELANTE]]
+[[VAGANDO EN SOLEDAD]]
+[[AMANECER GLORIOSO]]
+**
+
+
+**
+
+**Coros:
+
+**
+
